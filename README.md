@@ -21,6 +21,8 @@ Loans and credit cards
 Loan distribution
 
 Project Workflow:-
+
+
                   ┌─────────────────┐
                   │ Microsoft       │
                   │ Outlook         │
