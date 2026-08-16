@@ -155,8 +155,8 @@ Personal Loan
 Student Loan
 This helps identify popular loan types and can support future promotional strategies.
 📷 Dashboard Preview
-https://github.com/AayushChaudhary2026/Financial-Dashboard/blob/main/Dashboard%20Part-1.png
-https://github.com/AayushChaudhary2026/Financial-Dashboard/blob/main/Dashboard%20Part-2.png
+<img src="Dashboard Part-1.png" width="100%">
+<img src="Dashboard Part-2.png" width="100%">
 
 🔗 End-to-End Solution
 3 Input Files
